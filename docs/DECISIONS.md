@@ -102,3 +102,7 @@ Preserve PR49 clocks/budgets/mix and PR48 finale. Raise only early ordinary caps
 
 ## D042 — PROPOSED PR51: continuous ordinary encounter director (2026-11-01)
 Supersede the finite ordinary-wave runtime budgets of D040/D041 while preserving their timed boundaries, rewards and PR50 placement. Six profiles set target/hard cap to4/6,5/7,6/8,7/9,7/9,8/10; actual successful spawns use deterministic rolling40 weighted-deficit composition. The ordinary scheduler uses only the active gameplay clock, with at most one opportunity per ~390–569ms low pressure or ~975–1325ms normal pressure, and no pause backlog. Introductions prioritize supporting Bobrozombi without bypassing hard caps. At242s stop ordinary replenishment; at260s mark the existing two-line Marcin introduction and switch to the finite 2-escort/12-reinforcement boss-only scheduler, preserving seven-nonboss cap and living survivors. HUD displays only earned kills, no denominator. Earlier decision records remain historical. D042 remains proposed until CI, extended Chromium and independent review are complete.
+
+## D043 — ACCEPTED PR145: retencja artefaktów CI (2026-12-19)
+
+Web CI kompiluje i weryfikuje `dist/index.html` przy zachowaniu istniejących testów. `klusoczlek-dist` nie jest archiwizowany. `act5-chromium-qa` przechowuje dostępne zrzuty przez 7 dni, także po błędzie testów. GitHub Pages zachowuje osobny artefakt `github-pages` z jednodniową retencją. Usuwanie starszych artefaktów wymaga osobnej zgody właściciela.
