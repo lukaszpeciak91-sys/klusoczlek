@@ -5,6 +5,11 @@
 
 # PROGRESS
 
+## PR145 — retencja artefaktów GitHub Actions (draft)
+
+- Web CI zachowuje testy, kompilację i weryfikację `dist/index.html`. Usunięto archiwizację `klusoczlek-dist`, a `act5-chromium-qa` ma retencję 7 dni i nadal zbiera dostępne zrzuty po błędzie.
+- Workflow GitHub Pages zachowuje swój jednodniowy artefakt. Zachowanie uploadu i retencji potwierdzi zwykły przebieg CI. Usuwanie starszych artefaktów wymaga osobnej zgody właściciela.
+
 ## PR50 — combat pacing and visible ordinary entries (2026-11-01; independent audit required)
 - Verified PR49 merged; main `cc7c3b3f9cd091447b43e170f4133bc0d8363589`. Preserve initial three actors; camera-edge placement with unchanged220px safety/nav/footprints and finite world fallback, then275ms paced refill. Early caps5/6/7/8, late8/9 and boss7. Boss scheduler/placements remain unchanged.
 - Baseline real Chromium nine seed/viewport combinations: world-corner trio1018px away, often no visible enemy within10s; no160px threatening entry observed. RED6 spawn/cap tests + RED side-entry visual correction → GREEN7; full Node190/190. Focused Chromium passed three sizes, measured arrivals283/567ms, caps/survivors/heavy gate and pause/focus/orientation. Full Chromium72 PASS groups exit0; all9 before/after pairs: first enemy in first active frame, two by233ms,4–5 visible at1s versus0 before;160px threatening range1.15–1.52s. Final CI evidence belongs to the PR.
